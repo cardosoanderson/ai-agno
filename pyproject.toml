@@ -1,0 +1,37 @@
+[project]
+name = "ai-agno"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Anderson Cardoso", email = "cardoso.s.anderson@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "agno[sqlite]>=3.3.2",
+    "fastapi>=0.167.0",
+    "google>=3.0.0",
+    "google-genai>=3.9.0",
+    "groq>=1.7.0",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "sqlalchemy[asyncio]>=2.1.10",
+    "streamlit>=1.68.0",
+    "tavily>=1.1.0",
+    "tavily-python>=0.8.5",
+    "uvicorn>=0.56.0",
+    "watchdog>=7.1.1",
+    "yfinance>=1.8.0",
+]
+
+[project.scripts]
+ai-agno = "ai_agno:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "watchdog>=7.1.1",
+]
