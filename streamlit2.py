@@ -3,9 +3,10 @@ import json
 from pprint import pprint
 import streamlit as st
 import uuid
+import os
 
 AGENT_ID = "asistente"
-ENDPOINT = f"http://localhost:7777/agents/{AGENT_ID}/runs"
+ENDPOINT = f"{os.getenv('FASTAPI_URL')}/agents/{AGENT_ID}/runs"
 
 if "session_id" not in st.session_state:
     st.session_state.session_id = str(uuid.uuid4())
